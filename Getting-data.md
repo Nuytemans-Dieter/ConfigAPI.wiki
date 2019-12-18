@@ -50,3 +50,5 @@ if (value instanceof Vector)  // Check if the retreived Object is a Vector
     // Do something
 }
 ```
+
+[Go back](https://github.com/Nuytemans-Dieter/ConfigAPI/wiki/Getting-started) or [continue](https://github.com/Nuytemans-Dieter/ConfigAPI/wiki/ConfigAPI-utility-methods)
