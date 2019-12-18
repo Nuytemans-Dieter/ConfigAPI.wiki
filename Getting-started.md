@@ -13,6 +13,9 @@ update_notifier: true
 # Whether players are allowed to enter their bed
 allow_sleep: false
 
+# The max amount of players that are allowed to sleep simultaneously
+max_players: 10
+
 # Sent to a player that enters their bed
 message_sleep: "Have a good night!"
 ```
