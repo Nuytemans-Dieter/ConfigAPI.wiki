@@ -12,3 +12,5 @@ This API was created with a very specific goal in mind so there are some limitat
 
 If either one of these limitations bother you, this API is not for you.
 Download any version from the [versions folder](https://github.com/Nuytemans-Dieter/ConfigAPI/tree/master/versions).
+
+Proceed to the next page by clicking [here](https://github.com/Nuytemans-Dieter/ConfigAPI/wiki/Getting-started)
