@@ -40,5 +40,5 @@ Forcing an overwrite of the live config is also possible:
 config.forceDefaultConfig();
 ```
 
-Go back to the previous page by clicking [here](https://github.com/Nuytemans-Dieter/ConfigAPI/wiki)
-Proceed to the next page by clicking [here](https://github.com/Nuytemans-Dieter/ConfigAPI/wiki/Getting-data)
+
+[Go back](https://github.com/Nuytemans-Dieter/ConfigAPI/wiki) or [continue](https://github.com/Nuytemans-Dieter/ConfigAPI/wiki/Getting-data)
