@@ -1,3 +1,4 @@
+## Wiki navigation
 ### Basic info
 [Home](https://github.com/Nuytemans-Dieter/ConfigAPI/wiki)
 ### Usage guide
