@@ -39,3 +39,6 @@ Forcing an overwrite of the live config is also possible:
 ``` Java
 config.forceDefaultConfig();
 ```
+
+Go back to the previous page by clicking [here](https://github.com/Nuytemans-Dieter/ConfigAPI/wiki)
+Proceed to the next page by clicking [here](https://github.com/Nuytemans-Dieter/ConfigAPI/wiki/Getting-data)
