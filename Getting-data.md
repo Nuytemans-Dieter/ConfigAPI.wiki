@@ -19,11 +19,34 @@ config.getString("message_sleep");
 Retreiving any of the primitive types above has been integrated as `getInt(String path)`, `getDouble(String path)` and `getLong(String path)`. If the type does not match or the path does not exist, `0` will be returned.
  ``` Java
 config.getInt("max_players");
-config.getInt("max_players");
+config.getDouble("max_players");
+config.getLong("max_players");
 ```
 
 ## Get a boolean
 This method is quite straightforward. But as always: the type must match and the path must exist. If an error occurs, `false` is returned.
  ``` Java
 config.getBoolean("update_notifier");
+```
+
+## Get an ItemStack
+The `ItemStack` class is quite important on Spigot servers so getting one from a config has been streamlined in a method. The same rules still apply (type must match & path must exist), otherwise `null` is returned.
+ ``` Java
+config.getItemStack("path_to_itemstack");
+```
+
+## Get any other type
+You can easily get an `Object` by executing the method below. If the path does not exist, `null` is returned.
+ ``` Java
+Object value = config.getObject("path_to_itemstack");
+```
+If you want to get any other type, say a `Vector`, there is a way to convert the `Object`.
+ ``` Java
+Vector vector;
+if (value instanceof Vector)  // Check if the retreived Object is a Vector
+{
+   vector = (Vector) value;    // Cast (convert) the retreived value to a Vector
+} else {
+    // Do something
+}
 ```
