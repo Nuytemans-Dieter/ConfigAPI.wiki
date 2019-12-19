@@ -5,6 +5,7 @@ Some prominent features of this API are:
  - Easily create and manage **several configuration files** simultaneously
  - Reporting all missing (and/or redundant) options to the console to help server admins track down issues
  - Works out of the box but more precise ***settings*** are available
+ - Reloading a config file by just calling a single method after which all values are refreshed
 
 This API was created with a very specific goal in mind so there are some limitations:
  - ConfigAPI is for **reading** only with the exception of copying a file from the jar file to the server
