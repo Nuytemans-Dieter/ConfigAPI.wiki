@@ -1,5 +1,5 @@
 ## Welcome to the ConfigAPI wiki!
-ConfigAPI is an API for Spigot plugins. Its main goal is to allow a developer to introduce new options in the config file more easily. Missing options can be retreived and/or reported to the console. 
+ConfigAPI is an API for Spigot plugins. Its main goal is to allow a developer to introduce new options in the config file more easily and make sure they also don't have to worry about managing multiple configuration files.  Missing options can be retreived and/or reported to the console. 
 
 Some prominent features of this API are:
  - Easily create and manage **several configuration files** simultaneously
@@ -8,7 +8,7 @@ Some prominent features of this API are:
 
 This API was created with a very specific goal in mind so there are some limitations:
  - ConfigAPI is for **reading** only with the exception of copying a file from the jar file to the server
- - In order to read, you need to know the exact path of an option (eg. you can't get a list of keys through this API)
+ - In order to read an option, you need to know its exact path (eg. you can't get a list of keys through this API)
 
 If either one of these limitations bother you, this API is not for you.
 Download any version from the [versions folder](https://github.com/Nuytemans-Dieter/ConfigAPI/tree/master/versions).
