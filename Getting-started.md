@@ -23,7 +23,7 @@ message_sleep: "Have a good night!"
 ## Copying the config file
 You now have a config file in your `resources folder` but we want a server owner to be able to access it. That's why we will copy the config to the server. To make a clear difference from now on: with live config I mean the config file on the server which may or may not be edited by an admin and when I mention the default config, I'm talking about the one in the `resources folder` which contains all default values.
 
-We will need one instance of ConfigAPI for each config file. There are two constructors but for now, we'll stick with the simpler one. Two parameters are required: a String and a JavaPlugin.
+We will need one instance of ConfigAPI **for each config file**. There are two constructors but for now, we'll stick with the simpler one. Two parameters are required: a String and a JavaPlugin.
 1. The String should be the name of your config file (in our case `myConfig.yml`)
 2. We will pass the main of our project as second parameter. This will help ConfigAPI find the right folder and any output will be sent from your plugin and not from ConfigAPI.
 
@@ -31,11 +31,11 @@ Let's assume that the code below is located in our `onEnable()` method in our Pl
 ``` Java
 ConfigAPI config = new ConfigAPI("myConfig.yml", this);
 ```
-By default, `myConfig.yml` will already be copied to the server because it did not exist yet. However, it is also possible to do this manually. The method below will replace the live config by the default config IF it does **not** exist yet. If it does exist, nothing will happen.
+By default `myConfig.yml` will be copied to the server by ConfigAPI's constructor if it isn't present yet (or anymore). However, it is also possible to do this manually. The method below will replace the live config by the default config IF it does **not** exist yet. If it does exist, nothing will happen.
 ``` Java
 config.copyDefConfigIfNeeded();
 ```
-Forcing an overwrite of the live config is also possible:
+Forcing an overwrite of the live config is also possible. Needless to say, all contents of the live config will be overwritten by those in the default config file.
 ``` Java
 config.forceDefaultConfig();
 ```
