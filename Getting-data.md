@@ -9,6 +9,21 @@ config.contains("update_notifier");
 ```
 In our example, this will return `true`. Note that default values may be loaded where the live config has missing options. While using ConfigAPI, `contains()` will only return `false` if a non-existant path was provided so this should never happen.
 
+## Get the YamlConfiguration
+All supported types (by Spigot) can be retreived by calling `ConfigAPI.getConfiguration()` which will return a `YamlConfiguration` that contains of the live config of which the missing values are added (**always** regardless of the settings). This way, no [default functionality](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/configuration/file/YamlConfiguration.html) is lost. Some of its methods are used often and are also implemented in the ConfigAPI class itself (see the sections below). It should be noted that this is generated when this method is executed so **you might want to avoid making this call too often**. It is adviseable to store it in a variable if you intend to use it multiple times.
+``` Java
+YamlConfiguration yamlConfig = config.getConfiguration();
+// Now you can use any YamlConfiguration method (see Spigot's Javadocs)
+```
+Getting **only** the live config (in which options may be missing) is possible by the method below. This `YamlConfiguration` is loaded from a `File`.
+``` Java
+YamlConfiguration yamlConfig = config.getLiveConfiguration();
+```
+To get a `YamlConfiguration` of the default config, execute the code below. This `YamlConfiguration` is loaded from a stream.
+``` Java
+YamlConfiguration yamlConfig = config.getDefaultConfiguration();
+```
+
 ## Get a String
 Strings are supported and can easily be retreived. Note that this path must be set to a String. If this is not the case, or it does not exist, an empty String will be returned.
 ``` Java
@@ -35,12 +50,14 @@ The `ItemStack` class is quite important on Spigot servers so getting one from a
 config.getItemStack("path_to_itemstack");
 ```
 
-## Get any other type
+## Get an Object or any other type
 You can easily get an `Object` by executing the method below. If the path does not exist, `null` is returned.
  ``` Java
 Object value = config.getObject("path_to_itemstack");
 ```
 If you want to get any other type, say a `Vector`, there is a way to convert the `Object`.
+
+**Author's note**: It is also possible to get a `YamlConfiguration` which supports more types so this workaround may be redundant. This has been explained earlier on this page (see: [Get the YamlConfiguration](#Get-the-YamlConfiguration)).
  ``` Java
 Vector vector;
 if (value instanceof Vector)  // Check if the retreived Object is a Vector
