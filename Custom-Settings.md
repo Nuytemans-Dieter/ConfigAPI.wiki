@@ -91,4 +91,4 @@ ConfigAPI myConfig = new ConfigAPI("myConfig.yml", mySettings, this);  // Create
 // Do your config reading here
 ```
 
-[Go back](https://github.com/Nuytemans-Dieter/ConfigAPI/wiki/ConfigAPI-utility-methods) or ~~[continue]()~~ Nope, that's it for now!
+[Go back](https://github.com/Nuytemans-Dieter/ConfigAPI/wiki/ConfigAPI-utility-methods) or [continue](https://github.com/Nuytemans-Dieter/ConfigAPI/wiki/Miscellaneous)
