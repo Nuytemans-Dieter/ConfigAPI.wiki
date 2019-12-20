@@ -12,3 +12,4 @@
 <sub>(still easy, don't worry)</sub>
 
 [Custom Settings](https://github.com/Nuytemans-Dieter/ConfigAPI/wiki/Custom-Settings)
+[Misc](https://github.com/Nuytemans-Dieter/ConfigAPI/wiki/Miscellaneous)
