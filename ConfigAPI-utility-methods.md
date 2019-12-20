@@ -37,7 +37,7 @@ If you are not satisfied with the way the missing options are reported or if you
 ```Java
 Map<String,Object> missingOptions = config.getMissingOptions();
 ``` 
-The code below is a very simple way of reporting the missing options to the console yourself. The code has been given some comments to clear its intentions.
+The code below is a very simple way of reporting the missing options to the console yourself. The code has been given some comments to clarify its intentions.
 ``` Java                  
 if (missingOptions.size() > 0)
 {
