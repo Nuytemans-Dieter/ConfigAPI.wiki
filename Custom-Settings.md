@@ -65,13 +65,27 @@ This has no purpose besides testing but it is possible to output all settings of
 ``` Java
 mySettings.printSettings();
 ```
+The output will look like this:
+``` console
+[Server thread/INFO]: [ConfigAPI] |------------------------|-------|
+[Server thread/INFO]: [ConfigAPI] | Setting name           | Value |
+[Server thread/INFO]: [ConfigAPI] |------------------------|-------|
+[Server thread/INFO]: [ConfigAPI] | dodebuglogging         | false |
+[Server thread/INFO]: [ConfigAPI] | usecolors              | true  |
+[Server thread/INFO]: [ConfigAPI] | autoloadvalues         | false |
+[Server thread/INFO]: [ConfigAPI] | reportredundantoptions | true  |
+[Server thread/INFO]: [ConfigAPI] | loaddefaults           | true  |
+[Server thread/INFO]: [ConfigAPI] | reportmissingoptions   | true  |
+[Server thread/INFO]: [ConfigAPI] | reportnewconfig        | true  |
+[Server thread/INFO]: [ConfigAPI] |------------------------|-------|
+```
 
 ## An example with the 'advanced' constructor of ConfigAPI
 An instance of `ConfigAPI` will be created with custom `Settings` in the example below. It is assumed that this code is in an `onEnable()` method of a `JavaPlugin`.
 ``` Java
 Settings mySettings = new Settings();  // Create an instance of Settings with default values
 mySettings.setUseColors( false );      // Disable colors in logging messages
-mysettings.setReportRedundantOptions( true ); // Enable the logging of redundant options
+mySettings.setReportRedundantOptions( true ); // Enable the logging of redundant options
 
 ConfigAPI myConfig = new ConfigAPI("myConfig.yml", mySettings, this);  // Create a ConfigAPI with our chosen settings
 // Do your config reading here
