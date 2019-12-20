@@ -27,3 +27,5 @@ Output:
 ```
 [Server thread/INFO]: [ConfigAPI] Your message here!
 ```
+
+[Go back](https://github.com/Nuytemans-Dieter/ConfigAPI/wiki/Custom-Settings) or ~~[continue]()~~ Nope, that's it for now!
