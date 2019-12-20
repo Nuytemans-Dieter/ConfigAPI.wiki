@@ -23,7 +23,7 @@ message_sleep: "Have a good night!"
 ## Copying the config file
 You now have a config file in your `resources folder` but we want a server owner to be able to access it. That's why we will copy the config to the server. To make a clear difference from now on: with live config I mean the config file on the server which may or may not be edited by an admin and when I mention the default config, I'm talking about the one in the `resources folder` which contains all default values.
 
-We will need one instance of ConfigAPI **for each config file**. There are two constructors but for now, we'll stick with the simpler one. Two parameters are required: a String and a JavaPlugin.
+We will need one instance of ConfigAPI **for each config file**. There are two constructors but for now, we'll stick with the simpler one ([click here to see an 'advanced' example](https://github.com/Nuytemans-Dieter/ConfigAPI/wiki/Custom-Settings#an-example-with-the-advanced-constructor-of-configapi)). Two parameters are required: a String and a JavaPlugin.
 1. The String should be the name of your config file (in our case `myConfig.yml`)
 2. We will pass the main of our project as second parameter. This will help ConfigAPI find the right folder and any output will be sent from your plugin and not from ConfigAPI.
 
