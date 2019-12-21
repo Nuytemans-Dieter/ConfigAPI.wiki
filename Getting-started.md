@@ -1,6 +1,6 @@
 # Getting started
 ## Installing the API
-You can just download any version from the [versions folder](https://github.com/Nuytemans-Dieter/ConfigAPI/tree/master/versions) and ship it within your project. This project is completely open source ([see license](https://github.com/Nuytemans-Dieter/ConfigAPI/blob/master/LICENSE)) so feel free to make any changes and/or include it in a commercial project, no credits required.
+You can just download any version from the [versions folder](https://github.com/Nuytemans-Dieter/ConfigAPI/tree/master/versions) and ship it within your project. Make sure the scope of the module is set to `compile`. This project is completely open source ([see license](https://github.com/Nuytemans-Dieter/ConfigAPI/blob/master/LICENSE)) so feel free to make any changes and/or include it in a commercial project, no credits required.
 
 After downloading any version, put the JAR file in your `external libraries`. Now you're ready to go!
 
