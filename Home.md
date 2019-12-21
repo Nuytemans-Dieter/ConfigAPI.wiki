@@ -11,6 +11,7 @@ This API was created with a very specific goal in mind so there are some limitat
  - ConfigAPI is for **reading** only with the exception of copying a file from the jar file to the server
  - ~~In order to read an option, you need to know its exact path (eg. you can't get a list of keys through this API)~~ 
    - This is now possible through [ConfigAPI#getConfiguration()](https://github.com/Nuytemans-Dieter/ConfigAPI/wiki/Getting-data#Get-the-YamlConfiguration) which will provide a `YamlConfiguration`
+ - Only **YAML** files are supported
 
 If either one of these limitations bother you, this API is not for you.
 Download any version from the [versions folder](https://github.com/Nuytemans-Dieter/ConfigAPI/tree/master/versions).
